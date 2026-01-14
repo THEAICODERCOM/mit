@@ -1,0 +1,2533 @@
+{
+    "name": "Quiz Bot",
+    "verificationLevel": 1,
+    "explicitContentFilter": 2,
+    "defaultMessageNotifications": 1,
+    "afk": null,
+    "widget": {
+        "enabled": null,
+        "channel": null
+    },
+    "channels": {
+        "categories": [
+            {
+                "name": "Administrator tab",
+                "permissions": [
+                    {
+                        "roleName": "Administrator",
+                        "allow": "1049600",
+                        "deny": "0"
+                    },
+                    {
+                        "roleName": "@everyone",
+                        "allow": "0",
+                        "deny": "1049600"
+                    },
+                    {
+                        "roleName": "muted",
+                        "allow": "0",
+                        "deny": "274877909056"
+                    },
+                    {
+                        "roleName": "Owner",
+                        "allow": "1049600",
+                        "deny": "0"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "💬・staff-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Administrator tab",
+                        "topic": "Planning the server with other Admins",
+                        "permissions": [
+                            {
+                                "roleName": "Administrator",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1049600"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🪵・log",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Administrator tab",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "3072"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "1024",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Role removed",
+                                        "description": "<@&1459580874332045582>",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:55:29.824000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:55:32.028Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Role added",
+                                        "description": "<@&1461009712198848715>",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:55:26.401000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:55:26.906Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Role added",
+                                        "description": "<@&1459580874332045582>",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:50:05.278000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:50:06.842Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Member joined",
+                                        "description": "<@1459867582243934342> 14th to join\ncreated 3 days, 3 hours and 37 minutes ago",
+                                        "url": null,
+                                        "color": 5496236,
+                                        "timestamp": "2026-01-14T14:49:48.079000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:49:51.795Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Role removed",
+                                        "description": "<@&1459580874008956953>",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:48:14.474000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Wick#3938",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/536991182035746816/c850c9bbeb25e119a4c85a9bfdb7871e.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/5KQX65RAmhBEPE0cpjLLhndLnaOFCLfbbKIoOQUQRKE/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/536991182035746816/c850c9bbeb25e119a4c85a9bfdb7871e.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 536991182035746816"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:48:16.864Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Member joined",
+                                        "description": "<@1459867582243934342> 14th to join\ncreated 3 days, 3 hours and 34 minutes ago",
+                                        "url": null,
+                                        "color": 5496236,
+                                        "timestamp": "2026-01-14T14:47:31.003000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Role removed",
+                                        "description": "Pro Quizzer",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:47:31.411000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Member left",
+                                        "description": "<@1459867582243934342> joined now\n**Roles:**",
+                                        "url": null,
+                                        "color": 16774575,
+                                        "timestamp": "2026-01-14T14:47:31.469000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:47:31.827Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Member joined",
+                                        "description": "<@1459867582243934342> 14th to join\ncreated 3 days, 3 hours and 30 minutes ago",
+                                        "url": null,
+                                        "color": 5496236,
+                                        "timestamp": "2026-01-14T14:43:33.037000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Role removed",
+                                        "description": "Pro Quizzer",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:43:33.532000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Member left",
+                                        "description": "<@1459867582243934342> joined now\n**Roles:**",
+                                        "url": null,
+                                        "color": 16774575,
+                                        "timestamp": "2026-01-14T14:43:33.600000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:43:36.790Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Role removed",
+                                        "description": "<@&1459820948596461633>",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:42:54.363000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "vikingkingboy",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/711196981808332820/485cc497a7742bb3eccfa21ac751165e.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/p2hMj2-GV4d8bKdTVLrJxjlHrIQHNRCgnpUlfcX4UJc/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/711196981808332820/485cc497a7742bb3eccfa21ac751165e.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 711196981808332820"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:42:56.861Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Message deleted in #verify-here",
+                                        "description": "<@&1459820948596461633>\n\nMessage ID: 1461007639445241897",
+                                        "url": null,
+                                        "color": 14507859,
+                                        "timestamp": "2026-01-14T14:42:50.270000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "grisaiaphantomtrigger_10301",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/2SvmCnKqUvSTxa2cX4Fl7u3m9KMRjBGNjLoG1cpgrpc/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1324354578338025533"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:42:51.788Z"
+                            },
+                            {
+                                "username": "Carl-bot Logging",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459606955940249633/a8960198c38eed9eaaca0ba1d2deaa8b.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "Member joined",
+                                        "description": "<@1459867582243934342> 14th to join\ncreated 3 days, 3 hours and 29 minutes ago",
+                                        "url": null,
+                                        "color": 5496236,
+                                        "timestamp": "2026-01-14T14:42:17.193000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Mod Bot Remaster#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/05cdf91564878c8c2258d262312d5dd1.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/vH5SPkzvm2nqvVPAoXxbX8fwi6Z4Mk0A2LixfQoHiiM/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/05cdf91564878c8c2258d262312d5dd1.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Role removed",
+                                        "description": "Pro Quizzer",
+                                        "url": null,
+                                        "color": 4359924,
+                                        "timestamp": "2026-01-14T14:42:17.868000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    },
+                                    {
+                                        "title": "Member left",
+                                        "description": "<@1459867582243934342> joined now\n**Roles:**",
+                                        "url": null,
+                                        "color": 16774575,
+                                        "timestamp": "2026-01-14T14:42:18.026000+00:00",
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Pro quizzer#1188",
+                                            "iconURL": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png?size=1024",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/Mp-8Xn_JSeoFRu2bT3gzFZcRPDO-Qu8cvgARKBojFXY/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.png"
+                                        },
+                                        "footer": {
+                                            "text": "ID: 1459867582243934342"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T14:42:21.804Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "☢️・alert-channel",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Administrator tab",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "Administrator",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1051648"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "moderator-only",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Administrator tab",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "Administrator",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1051648"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "Community Updates",
+                                "avatar": "https://cdn.discordapp.com/avatars/669627189624307712/a0389d52d24fdef878aca87e8d52cc2a.webp",
+                                "content": "This channel has been set up to receive official Discord announcements for admins and moderators of Community servers. We'll let you know about important updates, such as new moderation features or changes to your server's eligibility for Server Discovery, here.\n\nYou can change which channel these messages are sent to at any time inside Server Settings. We recommend choosing your staff channel, as some information may be sensitive to your server.\n\nThanks for choosing Discord as the place to build your community!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-10T17:18:49.539Z"
+                            },
+                            {
+                                "username": "automod",
+                                "avatar": "https://cdn.discordapp.com/embed/avatars/0.png",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": null,
+                                        "description": null,
+                                        "url": null,
+                                        "color": null,
+                                        "timestamp": null,
+                                        "fields": [
+                                            {
+                                                "name": "notification_type",
+                                                "value": "activity_alerts_enabled",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "action_by_user_id",
+                                                "value": "1324354578338025533",
+                                                "inline": false
+                                            }
+                                        ],
+                                        "author": null,
+                                        "footer": null,
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-10T17:18:49.322Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "💻・code",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Administrator tab",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1051648"
+                            },
+                            {
+                                "roleName": "Administrator",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    }
+                ]
+            },
+            {
+                "name": "Announcements",
+                "permissions": [
+                    {
+                        "roleName": "@everyone",
+                        "allow": "0",
+                        "deny": "1024"
+                    },
+                    {
+                        "roleName": "muted",
+                        "allow": "0",
+                        "deny": "274877909056"
+                    },
+                    {
+                        "roleName": "Member",
+                        "allow": "1049600",
+                        "deny": "0"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "📢・announcements",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "w!setup",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-14T05:37:37.956Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🤖・bot-updates",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "👋・welcome",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "274877908992"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Andrew**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T20:09:34.963Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Fallen Knight**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:31:12.333Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Fallen Knight**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:11:23.505Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Fallen Knight**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:03:26.475Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Fallen Knight**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T18:41:41.463Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@colin**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T14:16:51.824Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@colin**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T14:15:45.904Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@colin**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T14:06:25.296Z"
+                            },
+                            {
+                                "username": "Carl-bot",
+                                "avatar": "https://cdn.discordapp.com/avatars/235148962103951360/ed3dac3b6e7a851df781632a4295fcb9.webp",
+                                "content": "Hello, **@Th3Be5tEver**, welcome to Quiz Bot. Make yourself feel Home. Also make sure to read #📘-rules",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:11:55.250Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🎉・events",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "274877908992"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "❓・qotd",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": "Question of the Day",
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "274877906944",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "QOTD Poster",
+                                "allow": "4503994764494864",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "📊・polls",
+                        "nsfw": false,
+                        "rateLimitPerUser": 5,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "562949953421312",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🤖・bot-usage",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "# For further assitence about the  Bot( @Quiz ) ask in #❓・questions",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:54:34.291Z"
+                            },
+                            {
+                                "username": "Quiz",
+                                "avatar": "https://cdn.discordapp.com/avatars/1454968008719073492/83fef9eff6f135766eda99b99d1b66ef.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "🤖 Ultimate Guide to @Quiz Bot",
+                                        "description": "Master standard chess terminology, dominate sports trivia, and climb the global leaderboards!",
+                                        "url": null,
+                                        "color": 3447003,
+                                        "timestamp": "2026-01-10T17:55:51.993000+00:00",
+                                        "fields": [
+                                            {
+                                                "name": "💎 Economy & Wealth",
+                                                "value": "• `/daily`: Claim your daily allowance. (Streak bonus included!)\n• `/gift <user> <amount>`: Transfer global coins to an ally.\n• `/balance [user]`: Check your Global and Server-specific vaults.",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🎮 Tactical Games",
+                                                "value": "• `/quiz <type>`: 300+ questions. Correct answers earn coins! (30s base cooldown)\n• `/quiz-rush <bet>`: 5 questions in 30s for 2x rewards!\n• `/challenge <user> <bet> <type>`: 1v1 battle! First to answer correctly wins the pot.\n• `/guesstheplayer <type>`: Identify the mystery professional from hints. (1m cooldown)\n• `/guess <name>`: Submit your intel for Guess the Player. (Hints cost 5 coins)\n• `/ration`: Review your tactical accuracy and quiz statistics.",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🏆 Shop & Leaderboard",
+                                                "value": "• `/shop`: Buy exclusive roles with your hard-earned coins!\n• `/leaderboard`: View the elite players by Wealth or Intelligence.",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🛠️ Command & Control (Admins)",
+                                                "value": "• `/addmoney`: Issue grants to a user's vault.\n• `/removemoney`: Confiscate funds from a user.\n• `/item`: Manage the server's shop inventory.\n• `/shop-delete-all`: Nuke the entire server shop.\n• `/questions`: Audit the full question bank.\n• `/admin-backup`: Generate data recovery protocols (Owner Only).\n• `/admin-repair`: Force a database integrity check (Owner Only).",
+                                                "inline": false
+                                            }
+                                        ],
+                                        "author": null,
+                                        "footer": null,
+                                        "thumbnail": {
+                                            "url": "https://cdn.discordapp.com/avatars/1454968008719073492/83fef9eff6f135766eda99b99d1b66ef.webp",
+                                            "proxyURL": "https://images-ext-1.discordapp.net/external/fl8GgExyzDDttpKFzUPwJ5sI8C6r6vlPyYPsCzZA_3I/https/cdn.discordapp.com/avatars/1454968008719073492/83fef9eff6f135766eda99b99d1b66ef.webp",
+                                            "height": 128,
+                                            "width": 128
+                                        },
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-10T17:55:51.888Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "📘-rules",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Announcements",
+                        "topic": "",
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "2048"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "https://discord.gg/6kZhfgAedk",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T17:35:48.209Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "# Rules\n**1.No NSFW content**\nLet's keep this server safe for everyone to use. Posting something that is NSFW will lead to a mute and warn.\n**2.No spamming**\nTry to not send a lot of messages in a row. If you can say something in 1 message there is no need to use 10.\n**3.No swearing**\nTry to not cuss a lot doing this to often may lead to a warn a mute and depending on what you said / the mod even a ban\n**4.No advertisements**\nDon't advertise.\n**5.Nicknames & Profile Pictures**\nYou nicknames and profile pictures should be appropriate.\n**6.No impersonating**\nPretty self explanatory.\n**7.Right use of channels**\nOnly use the channels for what they should be used for like #🤖・bot-commands  for well commands\n**8.Follow the discord rules**\nhttps://discord.com/guidelines\n**9.Listen to all Mods and Admins**\nMods can decide how to take action.\nNot everything has to be listed in the rules.\nYou can look at their top role to see if they are an admin or mod.",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T17:35:36.562Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    }
+                ]
+            },
+            {
+                "name": "Community",
+                "permissions": [
+                    {
+                        "roleName": "muted",
+                        "allow": "0",
+                        "deny": "274877909056"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "💬・general",
+                        "nsfw": false,
+                        "rateLimitPerUser": 2,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "therockin11",
+                                "avatar": "https://cdn.discordapp.com/avatars/1395060987777781821/333f5eef9b18c685abd8ef7703595458.webp",
+                                "content": "@everyone",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:46:34.046Z"
+                            },
+                            {
+                                "username": "therockin11",
+                                "avatar": "https://cdn.discordapp.com/avatars/1395060987777781821/333f5eef9b18c685abd8ef7703595458.webp",
+                                "content": "hi",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:03:44.647Z"
+                            },
+                            {
+                                "username": "therockin11",
+                                "avatar": "https://cdn.discordapp.com/avatars/1395060987777781821/333f5eef9b18c685abd8ef7703595458.webp",
+                                "content": "hi",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T18:44:11.609Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "/unlock",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-12T15:45:39.308Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "hi",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T17:25:07.209Z"
+                            },
+                            {
+                                "username": "th3_m0n5ter",
+                                "avatar": "https://cdn.discordapp.com/avatars/1379558418125291630/ff8ee437e3e03cb1f985eb24d95068c0.webp",
+                                "content": "kk",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:26:33.826Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "let me show you",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:26:27.319Z"
+                            },
+                            {
+                                "username": "th3_m0n5ter",
+                                "avatar": "https://cdn.discordapp.com/avatars/1379558418125291630/ff8ee437e3e03cb1f985eb24d95068c0.webp",
+                                "content": "where that?",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:26:09.236Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "nice the go to onboarding",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:25:01.161Z"
+                            },
+                            {
+                                "username": "th3_m0n5ter",
+                                "avatar": "https://cdn.discordapp.com/avatars/1379558418125291630/ff8ee437e3e03cb1f985eb24d95068c0.webp",
+                                "content": "i have enables community",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:24:34.633Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "📈・level",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "2048"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Member",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Owner",
+                                "allow": "2048",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "Arcane-chan ✨",
+                                "avatar": "https://cdn.discordapp.com/avatars/1217870452253397082/931e349cdb0737244480b0bd7155d9ec.webp",
+                                "content": "@Fallen Knight congratulations, you reached **level** **1** 📈📈📈. Keep talking to get more exlusive roles!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:44:41.683Z"
+                            },
+                            {
+                                "username": "Arcane-chan ✨",
+                                "avatar": "https://cdn.discordapp.com/avatars/1217870452253397082/931e349cdb0737244480b0bd7155d9ec.webp",
+                                "content": "@Fallen Knight congratulations, you reached **level** **1** 📈📈📈. Keep talking to get more exlusive roles!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-13T19:22:17.346Z"
+                            },
+                            {
+                                "username": "Arcane-chan ✨",
+                                "avatar": "https://cdn.discordapp.com/avatars/1217870452253397082/931e349cdb0737244480b0bd7155d9ec.webp",
+                                "content": "@Phantom congratulations, you reached **level** **3** 📈📈📈. Keep talking to get more exlusive roles!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T17:25:07.597Z"
+                            },
+                            {
+                                "username": "Arcane-chan ✨",
+                                "avatar": "https://cdn.discordapp.com/avatars/1217870452253397082/931e349cdb0737244480b0bd7155d9ec.webp",
+                                "content": "@Th3Be5tEver congratulations, you reached **level** **1** 📈📈📈. Keep talking to get more exlusive roles!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:23:09.978Z"
+                            },
+                            {
+                                "username": "Arcane-chan ✨",
+                                "avatar": "https://cdn.discordapp.com/avatars/1217870452253397082/931e349cdb0737244480b0bd7155d9ec.webp",
+                                "content": "@Phantom congratulations, you reached **level** **2** 📈📈📈. Keep talking to get more exlusive roles!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T08:54:34.457Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🤖・bot-commands",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "2147483648",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "📊・member-polls",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "562949953421312",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "✅・feedback",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "❓・questions",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Community",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 2,
+                        "name": "💡・ideas",
+                        "parent": "Community",
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Support",
+                "permissions": [
+                    {
+                        "roleName": "muted",
+                        "allow": "0",
+                        "deny": "274877909056"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "🎟️・ticket",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Support",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "274877908992"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "Ticket Tool",
+                                "avatar": "https://cdn.discordapp.com/avatars/557628352828014614/dd89587457ef9f971d331426cad9e2be.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": null,
+                                        "description": "To create a ticket use the Create ticket button",
+                                        "url": null,
+                                        "color": 3706428,
+                                        "timestamp": null,
+                                        "fields": [],
+                                        "author": {
+                                            "name": "Support"
+                                        },
+                                        "footer": {
+                                            "text": "TicketTool.xyz - Ticketing without clutter",
+                                            "iconURL": "https://tickettool.xyz/images/footer.png",
+                                            "proxyIconURL": "https://images-ext-1.discordapp.net/external/iRFWZax-j4sQGbZSg9tbK4bS7NNqRlPkR3Kv1YB55jc/https/tickettool.xyz/images/footer.png"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-10T17:34:08.045Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    }
+                ]
+            },
+            {
+                "name": "Fun",
+                "permissions": [
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "🏆・trophies-room",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Fun",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "274877908992"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🗣️・open-debate",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Fun",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "🔢・counting",
+                        "nsfw": false,
+                        "rateLimitPerUser": 2,
+                        "parent": "Fun",
+                        "topic": "Dont count twice in a row and dont mess up alright",
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "I cant count",
+                                "allow": "1024",
+                                "deny": "274878040128"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877910080"
+                            },
+                            {
+                                "roleName": "Rookie",
+                                "allow": "1049600",
+                                "deny": "563053032767552"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "bruh",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:16:38.901Z"
+                            },
+                            {
+                                "username": "counting",
+                                "avatar": "https://cdn.discordapp.com/avatars/510016054391734273/abde9a3c45dc8aea649fb74c5e91e5b9.webp",
+                                "content": "@Th3Be5tEver RUINED IT AT **2**!! Next number is **1**. **You can't count two numbers in a row.**",
+                                "embeds": [
+                                    {
+                                        "title": null,
+                                        "description": "Vote [here](https://countingbot.com/vote) to earn saves so you can continue counting next time. See `c!help`.",
+                                        "url": null,
+                                        "color": 9004502,
+                                        "timestamp": null,
+                                        "fields": [],
+                                        "author": null,
+                                        "footer": null,
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:16:23.627Z"
+                            },
+                            {
+                                "username": "th3_m0n5ter",
+                                "avatar": "https://cdn.discordapp.com/avatars/1379558418125291630/ff8ee437e3e03cb1f985eb24d95068c0.webp",
+                                "content": "3",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:16:23.323Z"
+                            },
+                            {
+                                "username": "th3_m0n5ter",
+                                "avatar": "https://cdn.discordapp.com/avatars/1379558418125291630/ff8ee437e3e03cb1f985eb24d95068c0.webp",
+                                "content": "2",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:16:19.590Z"
+                            },
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "1",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-10T17:11:03.104Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 2,
+                        "name": "💭・fun-memberchannels",
+                        "parent": "Fun",
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "64"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "Special",
+                "permissions": [
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 0,
+                        "name": "💬・rookie-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Special",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1024"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Rookie",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [
+                            {
+                                "username": "grisaiaphantomtrigger_10301",
+                                "avatar": "https://cdn.discordapp.com/avatars/1324354578338025533/eda1a93887a4b2aae11e877c630e5167.webp",
+                                "content": "oh thx",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:15:18.749Z"
+                            },
+                            {
+                                "username": "Pro quizzer",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                "content": "🤗 @Th3Be5tEver gives @Phantom a big warm hug!",
+                                "embeds": [],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:15:13.780Z"
+                            },
+                            {
+                                "username": "Pro quizzer",
+                                "avatar": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                "content": "",
+                                "embeds": [
+                                    {
+                                        "title": "🤖 Sentinel Bot Commands Help",
+                                        "description": "Here is a list of all available slash commands categorized by their usage.",
+                                        "url": null,
+                                        "color": 15844367,
+                                        "timestamp": null,
+                                        "fields": [
+                                            {
+                                                "name": "🛡️ Moderation",
+                                                "value": "**/purge <amount>** - Delete multiple messages\n**/kick <@user> [reason]** - Kick member (-30 trust)\n**/ban <@user> [reason]** - Ban member (-100 trust)\n**/massban <ids/mentions>** - Ban multiple users\n**/unban <user_id>** - Unban a user\n**/timeout <@user> <mins> [reason]** - Mute member\n**/warn <@user> <reason>** - Warn member (-10 trust)\n**/softban <@user> [reason]** - Ban/Unban (-50 trust)\n**/vmute / /vunmute** - Voice mute/unmute\n**/nickname <@user> [nick]** - Change nickname\n**/roleadd / /roleremove** - Manage user roles\n**/lock / /unlock** - Lock/Unlock channel\n**/lockdown / /unlockdown** - Server-wide lockdown\n**/antiraid <on/off>** - Auto-kick new joins\n**/cleanuser <@user>** - Purge user from all channels\n**/slowmode <secs>** - Set channel slowmode\n**/nuke** - Recreate channel",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🧠 AI Features",
+                                                "value": "**/setup** - Initialize AI memory for the server\n**/ask <question>** - Ask Sentinel about the server/rules\n**/summary [limit]** - Get an AI summary of recent chat\n**/whywarn [@user]** - AI explanation for recent moderation\n**/modsuggest <msg_id>** - AI evaluation of a specific message",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "⚖️ Trust System",
+                                                "value": "**/trust [@user]** - Check trust score\n**/settrust <@user> <score>** - Set trust score (Admin)\n**/cleartrust <@user>** - Reset trust to 100 (Admin)",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🛠️ Utility & Owner",
+                                                "value": "**/serverinfo** - Detailed server statistics\n**/userinfo [@user]** - Detailed user data\n**/roleinfo <@role>** - Info about a specific role\n**/ping** - Check bot latency\n**/poll <question>** - Create a simple poll\n**/avatar [@user]** - View user avatar\n**/inviteuser <user_id>** - Invite a user via DM (Owner)\n**/massinvite <ids>** - Mass invite users (Owner)",
+                                                "inline": false
+                                            },
+                                            {
+                                                "name": "🎉 Fun",
+                                                "value": "**/roll [sides]** - Roll a dice\n**/coinflip** - Flip a coin\n**/slap <@user>** - Slap a user\n**/hug <@user>** - Hug a user\n**/8ball <question>** - Ask the magic 8-ball",
+                                                "inline": false
+                                            }
+                                        ],
+                                        "author": null,
+                                        "footer": {
+                                            "text": "Tip: All commands are slash commands!"
+                                        },
+                                        "thumbnail": null,
+                                        "image": null
+                                    }
+                                ],
+                                "files": [],
+                                "pinned": false,
+                                "sentAt": "2026-01-11T12:14:40.780Z"
+                            }
+                        ],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "💬・regular-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Special",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "Regulare",
+                                "allow": "1024",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "@everyone",
+                                "allow": "562949953421312",
+                                "deny": "1024"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "💬・skilled-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Special",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1024"
+                            },
+                            {
+                                "roleName": "Skilled",
+                                "allow": "1049600",
+                                "deny": "0"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "💬・legend-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Special",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1024"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    },
+                    {
+                        "type": 0,
+                        "name": "💬・goat-chat",
+                        "nsfw": false,
+                        "rateLimitPerUser": 0,
+                        "parent": "Special",
+                        "topic": null,
+                        "permissions": [
+                            {
+                                "roleName": "@everyone",
+                                "allow": "0",
+                                "deny": "1024"
+                            },
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ],
+                        "messages": [],
+                        "isNews": false,
+                        "threads": []
+                    }
+                ]
+            },
+            {
+                "name": "Voice channels",
+                "permissions": [
+                    {
+                        "roleName": "muted",
+                        "allow": "0",
+                        "deny": "274877909056"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "children": [
+                    {
+                        "type": 2,
+                        "name": "💬 Chat",
+                        "bitrate": 64000,
+                        "userLimit": 0,
+                        "parent": "Voice channels",
+                        "permissions": [
+                            {
+                                "roleName": "muted",
+                                "allow": "0",
+                                "deny": "274877909056"
+                            },
+                            {
+                                "roleName": "Quarantine",
+                                "allow": "0",
+                                "deny": "377957125121"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "others": [
+            {
+                "type": 0,
+                "name": "wick-logs",
+                "nsfw": false,
+                "rateLimitPerUser": 0,
+                "parent": null,
+                "topic": null,
+                "permissions": [
+                    {
+                        "roleName": "@everyone",
+                        "allow": "262144",
+                        "deny": "1024"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "messages": [
+                    {
+                        "username": "Wick",
+                        "avatar": "https://cdn.discordapp.com/avatars/1461007527956316190/38f360bd26eb6df1c7fffc4a961f18f7.webp",
+                        "content": "",
+                        "embeds": [
+                            {
+                                "title": "Pro quizzer#1188 has been kicked!!",
+                                "description": "<:profile:661181618270240808> **Member:** Pro quizzer#1188 **[1459867582243934342]**\n<:rightSort:660836685843529759> **Reason:** Account Suspicious.",
+                                "url": null,
+                                "color": 3092790,
+                                "timestamp": null,
+                                "fields": [
+                                    {
+                                        "name": "More Details:",
+                                        "value": "<:noDM:660789872965189641> **Member Direct Messaged? ** <:cancel:660789591900684329>\n<:space:661191302242762773><:rightSort:660836685843529759> **`Bots cannot be messaged!`**\n<:kick:660816163592339467> **Member Punished?** <:cancel:660789591900684329>",
+                                        "inline": false
+                                    }
+                                ],
+                                "author": null,
+                                "footer": null,
+                                "thumbnail": {
+                                    "url": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp?size=128",
+                                    "proxyURL": "https://images-ext-1.discordapp.net/external/jNp367asAbRB5wlGpX-B8DBcADA4wP48h-sugQWoAPI/%3Fsize%3D128/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                    "height": 128,
+                                    "width": 128
+                                },
+                                "image": null
+                            }
+                        ],
+                        "files": [],
+                        "pinned": false,
+                        "sentAt": "2026-01-14T14:49:48.306Z"
+                    },
+                    {
+                        "username": "Wick",
+                        "avatar": "https://cdn.discordapp.com/avatars/1461007527956316190/38f360bd26eb6df1c7fffc4a961f18f7.webp",
+                        "content": "",
+                        "embeds": [
+                            {
+                                "title": "Pro quizzer#1188 has been kicked!!",
+                                "description": "<:profile:661181618270240808> **Member:** Pro quizzer#1188 **[1459867582243934342]**\n<:rightSort:660836685843529759> **Reason:** Account Suspicious.",
+                                "url": null,
+                                "color": 3092790,
+                                "timestamp": null,
+                                "fields": [
+                                    {
+                                        "name": "More Details:",
+                                        "value": "<:noDM:660789872965189641> **Member Direct Messaged? ** <:cancel:660789591900684329>\n<:space:661191302242762773><:rightSort:660836685843529759> **`Bots cannot be messaged!`**\n<:kick:660816163592339467> **Member Punished?** <:success:660789936651370497>",
+                                        "inline": false
+                                    }
+                                ],
+                                "author": null,
+                                "footer": null,
+                                "thumbnail": {
+                                    "url": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp?size=128",
+                                    "proxyURL": "https://images-ext-1.discordapp.net/external/jNp367asAbRB5wlGpX-B8DBcADA4wP48h-sugQWoAPI/%3Fsize%3D128/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                    "height": 128,
+                                    "width": 128
+                                },
+                                "image": null
+                            }
+                        ],
+                        "files": [],
+                        "pinned": false,
+                        "sentAt": "2026-01-14T14:47:31.669Z"
+                    },
+                    {
+                        "username": "Wick",
+                        "avatar": "https://cdn.discordapp.com/avatars/1461007527956316190/38f360bd26eb6df1c7fffc4a961f18f7.webp",
+                        "content": "",
+                        "embeds": [
+                            {
+                                "title": "Pro quizzer#1188 has been kicked!!",
+                                "description": "<:profile:661181618270240808> **Member:** Pro quizzer#1188 **[1459867582243934342]**\n<:rightSort:660836685843529759> **Reason:** Account Suspicious.",
+                                "url": null,
+                                "color": 3092790,
+                                "timestamp": null,
+                                "fields": [
+                                    {
+                                        "name": "More Details:",
+                                        "value": "<:noDM:660789872965189641> **Member Direct Messaged? ** <:cancel:660789591900684329>\n<:space:661191302242762773><:rightSort:660836685843529759> **`Bots cannot be messaged!`**\n<:kick:660816163592339467> **Member Punished?** <:success:660789936651370497>",
+                                        "inline": false
+                                    }
+                                ],
+                                "author": null,
+                                "footer": null,
+                                "thumbnail": {
+                                    "url": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp?size=128",
+                                    "proxyURL": "https://images-ext-1.discordapp.net/external/jNp367asAbRB5wlGpX-B8DBcADA4wP48h-sugQWoAPI/%3Fsize%3D128/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                    "height": 128,
+                                    "width": 128
+                                },
+                                "image": null
+                            }
+                        ],
+                        "files": [],
+                        "pinned": false,
+                        "sentAt": "2026-01-14T14:43:33.777Z"
+                    },
+                    {
+                        "username": "Wick",
+                        "avatar": "https://cdn.discordapp.com/avatars/1461007527956316190/38f360bd26eb6df1c7fffc4a961f18f7.webp",
+                        "content": "",
+                        "embeds": [
+                            {
+                                "title": "Pro quizzer#1188 has been kicked!!",
+                                "description": "<:profile:661181618270240808> **Member:** Pro quizzer#1188 **[1459867582243934342]**\n<:rightSort:660836685843529759> **Reason:** Account Suspicious.",
+                                "url": null,
+                                "color": 3092790,
+                                "timestamp": null,
+                                "fields": [
+                                    {
+                                        "name": "More Details:",
+                                        "value": "<:noDM:660789872965189641> **Member Direct Messaged? ** <:cancel:660789591900684329>\n<:space:661191302242762773><:rightSort:660836685843529759> **`Bots cannot be messaged!`**\n<:kick:660816163592339467> **Member Punished?** <:success:660789936651370497>",
+                                        "inline": false
+                                    }
+                                ],
+                                "author": null,
+                                "footer": null,
+                                "thumbnail": {
+                                    "url": "https://cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp?size=128",
+                                    "proxyURL": "https://images-ext-1.discordapp.net/external/jNp367asAbRB5wlGpX-B8DBcADA4wP48h-sugQWoAPI/%3Fsize%3D128/https/cdn.discordapp.com/avatars/1459867582243934342/fcf97da52d4b7eec149ad44280034aa6.webp",
+                                    "height": 128,
+                                    "width": 128
+                                },
+                                "image": null
+                            }
+                        ],
+                        "files": [],
+                        "pinned": false,
+                        "sentAt": "2026-01-14T14:42:19.318Z"
+                    }
+                ],
+                "isNews": false,
+                "threads": []
+            },
+            {
+                "type": 0,
+                "name": "modlogs",
+                "nsfw": false,
+                "rateLimitPerUser": 0,
+                "parent": null,
+                "topic": null,
+                "permissions": [
+                    {
+                        "roleName": "@everyone",
+                        "allow": "262144",
+                        "deny": "1024"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "377957125121"
+                    }
+                ],
+                "messages": [],
+                "isNews": false,
+                "threads": []
+            },
+            {
+                "type": 0,
+                "name": "verify-here",
+                "nsfw": false,
+                "rateLimitPerUser": 0,
+                "parent": null,
+                "topic": null,
+                "permissions": [
+                    {
+                        "roleName": "@everyone",
+                        "allow": "328704",
+                        "deny": "105226700865"
+                    },
+                    {
+                        "roleName": "Quarantine",
+                        "allow": "0",
+                        "deny": "66560"
+                    }
+                ],
+                "messages": [
+                    {
+                        "username": "Wick",
+                        "avatar": "https://cdn.discordapp.com/avatars/536991182035746816/c850c9bbeb25e119a4c85a9bfdb7871e.webp",
+                        "content": "",
+                        "embeds": [
+                            {
+                                "title": "<:verification:660790094877163532> **` Verification Required! `**",
+                                "description": "<:space:661191302242762773><:alarm:660789592160600103> **To access ` Quiz Bot `, you need to pass verification first.**\n<:space:661191302242762773><:space:661191302242762773><:rightSort:660836685843529759> Click on the **Verify** button below to start.",
+                                "url": null,
+                                "color": 3092790,
+                                "timestamp": null,
+                                "fields": [],
+                                "author": null,
+                                "footer": null,
+                                "thumbnail": null,
+                                "image": null
+                            }
+                        ],
+                        "files": [],
+                        "pinned": false,
+                        "sentAt": "2026-01-14T05:32:47.562Z"
+                    }
+                ],
+                "isNews": false,
+                "threads": []
+            }
+        ]
+    },
+    "roles": [
+        {
+            "name": "Owner",
+            "color": "#489ebe",
+            "hoist": true,
+            "permissions": "8864262743130097",
+            "mentionable": true,
+            "position": 42,
+            "isEveryone": false
+        },
+        {
+            "name": "co owner",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 41,
+            "isEveryone": false
+        },
+        {
+            "name": "Quarantine",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 39,
+            "isEveryone": false
+        },
+        {
+            "name": "Administrator",
+            "color": "#a80057",
+            "hoist": true,
+            "permissions": "8864262743130097",
+            "mentionable": true,
+            "position": 38,
+            "isEveryone": false
+        },
+        {
+            "name": "Staff",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "6764196607827984",
+            "mentionable": false,
+            "position": 32,
+            "isEveryone": false
+        },
+        {
+            "name": "I cant count",
+            "color": "#2c2423",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 31,
+            "isEveryone": false
+        },
+        {
+            "name": "muted",
+            "color": "#f4424b",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 30,
+            "isEveryone": false
+        },
+        {
+            "name": "«🎨» Dark",
+            "color": "#222222",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 29,
+            "isEveryone": false
+        },
+        {
+            "name": "‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎Exclusive‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 28,
+            "isEveryone": false
+        },
+        {
+            "name": "VIP",
+            "color": "#f1c40f",
+            "hoist": true,
+            "permissions": "6875658595991105",
+            "mentionable": false,
+            "position": 27,
+            "isEveryone": false
+        },
+        {
+            "name": "i am fast!",
+            "color": "#3a3a60",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 26,
+            "isEveryone": false
+        },
+        {
+            "name": "QOTD Poster",
+            "color": "#891ab4",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 25,
+            "isEveryone": false
+        },
+        {
+            "name": "Active member",
+            "color": "#430a1d",
+            "hoist": true,
+            "permissions": "352256125165121",
+            "mentionable": false,
+            "position": 24,
+            "isEveryone": false
+        },
+        {
+            "name": "Emoji creation",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "8796093022208",
+            "mentionable": false,
+            "position": 23,
+            "isEveryone": false
+        },
+        {
+            "name": "‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎Level Roles‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 22,
+            "isEveryone": false
+        },
+        {
+            "name": "Goat",
+            "color": "#c9b20b",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 21,
+            "isEveryone": false
+        },
+        {
+            "name": "Legend",
+            "color": "#b11b1d",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 20,
+            "isEveryone": false
+        },
+        {
+            "name": "Skilled",
+            "color": "#db34a6",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 19,
+            "isEveryone": false
+        },
+        {
+            "name": "Regulare",
+            "color": "#0ee258",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 18,
+            "isEveryone": false
+        },
+        {
+            "name": "Rookie",
+            "color": "#34d2db",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 17,
+            "isEveryone": false
+        },
+        {
+            "name": "‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎Ping‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 16,
+            "isEveryone": false
+        },
+        {
+            "name": "Mod Bot",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 15,
+            "isEveryone": false
+        },
+        {
+            "name": "Quiz Bot",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 14,
+            "isEveryone": false
+        },
+        {
+            "name": "Events",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 13,
+            "isEveryone": false
+        },
+        {
+            "name": "«🔔» NewAnnouncement",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 12,
+            "isEveryone": false
+        },
+        {
+            "name": "poll ping",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 11,
+            "isEveryone": false
+        },
+        {
+            "name": "QOTD",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 10,
+            "isEveryone": false
+        },
+        {
+            "name": "Chatrevive",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 9,
+            "isEveryone": false
+        },
+        {
+            "name": "Member",
+            "color": "#557a54",
+            "hoist": true,
+            "permissions": "281752072457792",
+            "mentionable": false,
+            "position": 8,
+            "isEveryone": false
+        },
+        {
+            "name": "Bot",
+            "color": "#000000",
+            "hoist": true,
+            "permissions": "8",
+            "mentionable": false,
+            "position": 7,
+            "isEveryone": false
+        },
+        {
+            "name": "+1 extra entry",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 6,
+            "isEveryone": false
+        },
+        {
+            "name": "Bot updates",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 5,
+            "isEveryone": false
+        },
+        {
+            "name": "Trial mod",
+            "color": "#2ecc71",
+            "hoist": true,
+            "permissions": "7350245096825062",
+            "mentionable": false,
+            "position": 3,
+            "isEveryone": false
+        },
+        {
+            "name": "Best Coder",
+            "color": "#0000ff",
+            "hoist": true,
+            "permissions": "0",
+            "mentionable": false,
+            "position": 2,
+            "isEveryone": false
+        },
+        {
+            "name": "@everyone",
+            "color": "#000000",
+            "hoist": false,
+            "permissions": "1659030006517313",
+            "mentionable": false,
+            "position": 0,
+            "isEveryone": true
+        }
+    ],
+    "bans": [],
+    "emojis": [
+        {
+            "name": "Screenshot20260111at140909",
+            "base64": "UklGRi4IAABXRUJQVlA4ICIIAAAQIgCdASpcAFwAPm0skkakIqGhLHkrQIANiWwAycG02n57Zv98t2tG1d1PteiPbc+YDzdvRB/gPRE/unWZegB0pP90/6s3M+8ZZf7efnPzA5cfUz5Mv83wU8xnqBet32b/gccfcof7zjkvqHqAfm31Xv8D/z+Xr6p/Zj4Bv5r/bv+b2HfKAPs2Lr1ct0WHumS/VXILq18dfj0Ms3M1QVp5RKwmjnZzOkdjskS0XPZvtRuLPARTVKEr7595TwaN79OdoCWd1eEbZRuOik71KawpsWg2QQyFDzewgXfBocHtENkDoPpCqU+1t2ANa9Wj8Zs/NNGJCLPuV5m0V8pcIvs67PmX5J9CDatGsZb1rzVsMI5vBz3CS9evwAD+/zoh5WWVuTNyToZHiV1krIoUwBsS9Nk4xNUmpbOwOHnlZ0AxmdgMIcQdifS1OURAkZhrzoWIRnMPrJeyV/nGEndDGsWaAP0Ue88Kx2XCZDrYkHOj0HW1Wlkn5W2rb1fUohYD2gt22mV23WtJt4Xp2f9t1ut/ByB5ZWPllfykwnBd/nnIirsxWO+Gve+Lq5K/tyuEAPt7Pq3lWLff4Ff9OKBXs9MQ+ngqM5wLpWNSgZevrnKvs4isL55r3d4SYe1S5BmbfGqz0uzjihQshWBQl0xEJbD7TovyPc4ufwWV6M7peLpOTcu5hkgKagZniLL2NU+5t4Nid/qkWzudGMovY4h/cdv1n+lU0BqEY/T4FrQCU5oenj8+PLWY9y+LnvgH6A3tWnZCoWt2M4KajMe5lf/nd0sQaf4fklR06/MoROTw989bobYQ7QlkM3Y5IG7G9V3K8B6/vm8JiBoRlFHZX0jUgR8blbJlIeKskhKYtq76sU2dXox/9pFraqydLPFmmNtfG83eMxAt2FKzwjiHtg+nCK2g7poO7wFb6vJxwHxqzfesWxsxqVXJoLPzR7Jr9Wnkbv1vDj+/fXimTJCh4tGO6G9/1+VBONjQI2XS7c/yzkMV6NHYHoKc+HZi55bqXW0/xZd1w0X7/fETV05r5le2+cY0wwf/jDXw5nqXc0ixRac8DK+K4xHfMG/zD7U37EjKKSr/8dn5R691ovAHt5/RZWBC7sYqCTMsSOULRw3EI3l6PsaUMGgM3E8xENawbkP/vfJEUD1/pnsZVxKWva3Qo9vkUzK84zYTU+fcDP/01ed1wrLIdKFlnWThqilCi7QHCDIIFudAIKR0zNQG6mMskZkH1vUVZKckJi7oBOT4ZjyleI9+1lDHvyHXPqBiX3+TcnUGjDbHwmx+rq6p2LGwWlO0vTURV2e2HGHNKqh/SSnRKVFaQKdSatpgEi5FB+YKemkL7EMC5opKOh0MOowHTRsG59M//iYaF7eluF5mC7KevnzT02g/DNNu0O/rwuGVmW8ANSC5Qlrz240hzMAF3S8ocJ/P0S5fEGOK64fQB1rKXnhCSXjLrlevQTGWEIwAjI1Ao8JT1Mk35acWCkOp7XuYFNQ/Mypjoa55j8627ZXRv5eWgieE9dOpcWSMOIAul7tfWIYmYINC/up7J5Gxe+H3jZ8at4JJCTsR9ObAu8OovGdjfayVZBF8QMKQ0R9xPmtnF+a66o/ST+fTe9wEY/FDgjX+fg5F0AYW/i7oxuocfOD/z/yY5T/TiP8m31069RiMu05lyxY4jxcZlSzW0GkztQ0nOYbUM290FOhyl3zQRb7AGOa+j7r8SlUgr3X2O6RjOiqP0NM2681phkXICt1RGZuCZn7cJNj+Ux4nXf6oHm8qOw67eziwWx+UveBkA6z9dNaLI2HhirFn7vv2qDSg3Apqr+doXfdDW7lOv6qvYjalcQHwVCIuXQaWHtvQHN16qigF407MneXFYd577UXr2zgeH0+Pa5ZMA5EXvChvvqfuQFxhQcilHMCiYwpsH341fvOXINSjeiN3FsNnk/gnmPsD+f5/Vf/wypP8G4vXv0HQAAVnsDa0ZozlWDx58huikwE8trj9zfq7Fx+KgHsrlBUHSkYK7mGrnI8nSlTqvqrJlioz7EMfdHGwr446Q06TXyO2aefqgFLv/VrbAtycG77nS2IxOxI7jpB0cR+UbfcHoRLLgFPwNCUBClrnRmSkr/TkFxZc8qUY+WtnxNDivOuvEoYlKWPFnWQ3O6NxkqJ7yuy1Xyc2cf3D9CEgH+k7pRK03G8ASx0qH9X9akjrzIcNlWvpXdpyWeWlSHpUjOPSIf6/4rT7kSDmsBbmnvwXZDKD6+A9Ir/UaEXhXQvobAzcToBHWW//pH1rj9ZY+z3DZz/6b8Gf1CZDXUwPsNjeKfHmh6kQZmkBxzxG2vW87olhLXIMD+J2J3/1Cf3y+YjqrJ3na67HBjHp/NpMs3e3gvbv6uAQW8sPlXKWTu5Bko75yMZl7M7ydFPGR8wIBJp3xTwwTDpyOP487G1FPNcbL4bh/llmBjxktgc42sll+m8uZwTU67V7A+nYpozFWqvmVQFgadHVvy6hwy8dZeGnDV49PEN8gbEToZrmidknB/XmOVVkTz7WXXEG2UUmiEuB0F8R2mSY197r34v817drh9FLybdzQomTs4UBxwLpjLZwz47DRHr5AR3q/uIprp4q3xL3muBf+LZVAvPQgcPiMDY0FYhNhh7N3AbMeCh8N6geTdpQBk1O6ThEznKwsQGet50u26mb90hizSQk1SCvQMRAoJfNz15eI3rRQQhJMxupijJ/NgK+/SjASRhNXSM4GoIWseokGCvDFRB8Wua0lRCLf+lhQVTsjhnGnU4AAAA="
+        }
+    ],
+    "members": [],
+    "createdTimestamp": 1768402613507,
+    "guildID": "1459580873589391412",
+    "id": "1461011196441268224",
+    "iconBase64": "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",
+    "iconURL": "https://cdn.discordapp.com/icons/1459580873589391412/2be90d3994c4920770f463874b6b5ea3.webp"
+}
